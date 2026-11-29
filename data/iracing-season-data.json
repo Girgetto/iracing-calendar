@@ -3,7 +3,7 @@
     "season": "2026 Season 4",
     "seasonNumber": 4,
     "seasonYear": 2026,
-    "lastUpdated": "2026-11-17T15:33:19.181Z",
+    "lastUpdated": "2026-11-29T15:08:47.385Z",
     "weeks": 39
   },
   "series": [
@@ -4096,7 +4096,7 @@
           "startDate": "2026-12-01T00:00:00.000Z",
           "endDate": "2026-12-07T00:00:00.000Z",
           "raceDateTime": "2026-12-06T13:00:00Z",
-          "conditions": "81°F/27°C, All dry events, Rolling start, Start zone, Full course cautions, Lucky dog, 3-G/W/C, Double-file Back, Qual scrutiny - Moderate. SLM: 3 tire sets",
+          "conditions": "71°F/22°C, All dry events, Rolling start, Start zone, Full course cautions, Lucky dog, 3-G/W/C, Double-file Back, Qual scrutiny - Moderate. SLM: 4 tire sets",
           "durationLaps": 300
         }
       ]
