@@ -3,8 +3,8 @@
     "season": "2027 Season 1",
     "seasonNumber": 1,
     "seasonYear": 2027,
-    "lastUpdated": "2026-12-16T01:57:00.145Z",
-    "weeks": 24
+    "lastUpdated": "2026-12-18T12:01:58.055Z",
+    "weeks": 14
   },
   "series": [
     {
@@ -5453,107 +5453,6 @@
       ]
     },
     {
-      "id": "nurburgring-endurance-championship-2026-season",
-      "name": "Nurburgring Endurance Championship - 2026 Season",
-      "category": "Sports Car",
-      "car": "Mercedes-AMG GT3 2020, Lamborghini Temerario GT3, Ferrari 296 GT3, Aston Martin Vantage GT3 EVO, BMW M4 GT3 EVO, Porsche 911 GT3 R (992), Ford Mustang GT3, Porsche 911 Cup (992.2), Mercedes-AMG GT4, BMW M4 G82 GT4 Evo, Aston Martin Vantage GT4, Porsche 718 Cayman GT4 Clubsport MR, Hyundai Elantra N TCR, Audi RS3 LMS Gen2 TCR, Honda Civic Type R TCR, BMW M2 Racing (G87)",
-      "licenseRange": "Rookie 4.0 --> Pro/WC 4.0, Team racing",
-      "raceFrequency": "Races on Saturday at 7 & 17:00 GMT & Sunday at 0 & 13 GMT",
-      "drops": 2,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-03-21T00:00:00.000Z",
-          "endDate": "2026-03-27T00:00:00.000Z",
-          "raceDateTime": "2026-04-01T12:00:00Z",
-          "conditions": "67°F/20°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 2,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-04-04T00:00:00.000Z",
-          "endDate": "2026-04-10T00:00:00.000Z",
-          "raceDateTime": "2026-04-04T09:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 3,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-04-25T00:00:00.000Z",
-          "endDate": "2026-05-01T00:00:00.000Z",
-          "raceDateTime": "2026-04-25T12:00:00Z",
-          "conditions": "66°F/19°C, Rain chance 29%, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 4,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-05-23T00:00:00.000Z",
-          "endDate": "2026-05-29T00:00:00.000Z",
-          "raceDateTime": "2026-05-23T09:00:00Z",
-          "conditions": "75°F/24°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 5,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-06-06T00:00:00.000Z",
-          "endDate": "2026-06-12T00:00:00.000Z",
-          "raceDateTime": "2026-06-06T12:00:00Z",
-          "conditions": "66°F/19°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 6,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-07-04T00:00:00.000Z",
-          "endDate": "2026-07-10T00:00:00.000Z",
-          "raceDateTime": "2026-07-04T09:00:00Z",
-          "conditions": "69°F/20°C, Rain chance 34%, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 7,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-08-08T00:00:00.000Z",
-          "endDate": "2026-08-14T00:00:00.000Z",
-          "raceDateTime": "2026-08-08T12:00:00Z",
-          "conditions": "69°F/21°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 8,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-08-29T00:00:00.000Z",
-          "endDate": "2026-09-04T00:00:00.000Z",
-          "raceDateTime": "2026-08-29T09:00:00Z",
-          "conditions": "67°F/20°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 9,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-10-10T00:00:00.000Z",
-          "endDate": "2026-10-16T00:00:00.000Z",
-          "raceDateTime": "2026-10-10T12:00:00Z",
-          "conditions": "67°F/19°C, All dry events, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        },
-        {
-          "week": 10,
-          "track": "Nürburgring Combined - Gesamtstrecke VLN",
-          "trackId": "n-rburgring-combined-gesamtstrecke-vln",
-          "startDate": "2026-11-07T00:00:00.000Z",
-          "endDate": "2026-11-13T00:00:00.000Z",
-          "raceDateTime": "2026-11-07T12:00:00Z",
-          "conditions": "65°F/18°C, Rain chance 29%, Grid by class, Rolling start, Local enforced cautions, Min 1 driver, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Permissive. MGT3E: fuel: 98%, -5.0kg F296: fuel: 99%, -5.0kg AMGT3: fuel: 99%, 5.0kg M4GT3: fuel: 98%, 5.0kg, pwr: -0.50% 992R: fuel: 98%, -8.0kg FMGT3: fuel: 97%, 20.0kg, pwr: - 0.50% BMWGT4: 5.0kg, pwr: -1.50% AMV4: -5.0kg P718: 8.0kg, pwr: -1.00% HECN7: fuel: 85%, -5.0kg, pwr: - 1.00% ARS3G2: fuel: 85%, pwr: -1.00% HCTR: fuel: 85%, pwr: -1.00% mins"
-        }
-      ]
-    },
-    {
       "id": "production-car-challenge-by-sim-lab",
       "name": "Production Car Challenge by Sim-Lab",
       "category": "Sports Car",
@@ -6850,63 +6749,6 @@
       ]
     },
     {
-      "id": "creventic-endurance-series-2026-season",
-      "name": "Creventic Endurance Series - 2026 Season",
-      "category": "Sports Car",
-      "car": "Mercedes-AMG GT3 2020, Lamborghini Temerario GT3, Ferrari 296 GT3, Aston Martin Vantage GT3 EVO, Audi R8 LMS EVO II GT3, BMW M4 GT3 EVO, Chevrolet Corvette Z06 GT3.R, Porsche 911 GT3 R (992), Ford Mustang GT3, Porsche 911 Cup (992.2), Ford Mustang GT4, Mercedes- AMG GT4, BMW M4 G82 GT4 Evo, Aston Martin Vantage GT4, Porsche 718 Cayman GT4 Clubsport MR, McLaren 570S GT4",
-      "licenseRange": "Class D 4.0 --> Pro/WC 4.0, Team racing",
-      "raceFrequency": "Races on Saturday at 1 & 13 GMT",
-      "drops": 0,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Autodromo Internazionale del Mugello - Grand Prix",
-          "trackId": "autodromo-internazionale-del-mugello-grand-prix",
-          "startDate": "2026-06-13T00:00:00.000Z",
-          "endDate": "2026-06-19T00:00:00.000Z",
-          "raceDateTime": "2026-06-13T12:00:00Z",
-          "conditions": "68°F/20°C, Rain chance 100%, Grid by class, Rolling start, Local advisory cautions, Min 2 drivers, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Moderate. mins"
-        },
-        {
-          "week": 2,
-          "track": "Circuit de Spa-Francorchamps - Grand Prix Pits",
-          "trackId": "circuit-de-spa-francorchamps-grand-prix-pits",
-          "startDate": "2026-07-18T00:00:00.000Z",
-          "endDate": "2026-07-24T00:00:00.000Z",
-          "raceDateTime": "2026-07-18T12:00:00Z",
-          "conditions": "68°F/20°C, Rain chance 41%, Grid by class, Rolling start, Local advisory cautions, Min 2 drivers, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Moderate. mins"
-        },
-        {
-          "week": 3,
-          "track": "Circuit de Barcelona Catalunya - Historic",
-          "trackId": "circuit-de-barcelona-catalunya-historic",
-          "startDate": "2026-08-15T00:00:00.000Z",
-          "endDate": "2026-08-21T00:00:00.000Z",
-          "raceDateTime": "2026-08-15T12:00:00Z",
-          "conditions": "87°F/31°C, Rain chance Slight, Grid by class, Rolling start, Local advisory cautions, Min 2 drivers, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Moderate. mins"
-        },
-        {
-          "week": 4,
-          "track": "Nürburgring Grand-Prix-Strecke - BES/WEC",
-          "trackId": "n-rburgring-grand-prix-strecke-bes-wec",
-          "startDate": "2026-09-12T00:00:00.000Z",
-          "endDate": "2026-09-18T00:00:00.000Z",
-          "raceDateTime": "2026-09-12T12:00:00Z",
-          "conditions": "67°F/19°C, Rain chance 42%, Grid by class, Rolling start, Local advisory cautions, Min 2 drivers, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Moderate. mins"
-        },
-        {
-          "week": 5,
-          "track": "Circuit de Barcelona Catalunya - Historic",
-          "trackId": "circuit-de-barcelona-catalunya-historic",
-          "startDate": "2026-09-26T00:00:00.000Z",
-          "endDate": "2026-10-02T00:00:00.000Z",
-          "raceDateTime": "2026-09-26T12:00:00Z",
-          "conditions": "81°F/27°C, Rain chance Slight, Grid by class, Rolling start, Local advisory cautions, Min 2 drivers, Max 16 drivers, Drive Fair Share - Declare drivers, Qual scrutiny - Moderate",
-          "durationMins": 1440
-        }
-      ]
-    },
-    {
       "id": "ferrari-296-challenge",
       "name": "Ferrari 296 Challenge",
       "category": "Sports Car",
@@ -7936,47 +7778,8 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T09:20:00Z",
-          "conditions": "Rain possible, Rolling start, Local enforced cautions, Qual scrutiny - Moderate. 20 mins Porsche Esports Supercup Global Open Qualifiers Porsche 911 Cup (992.2) Class D 4.0 --> Pro/WC 4.0 Races on Wednesday and Saturdays at 14 and 19 GMT Min entries for official: 6 | Split at: 30 | Drops: 0 Penalty every 17 incidents. DQ at 25 incidents."
-        },
-        {
-          "week": 1,
-          "track": "Circuit de Spa-Francorchamps - Grand Prix Pits",
-          "trackId": "circuit-de-spa-francorchamps-grand-prix-pits",
-          "startDate": "2026-05-13T00:00:00.000Z",
-          "endDate": "2026-05-19T00:00:00.000Z",
-          "raceDateTime": "2026-05-16T14:05:00Z",
-          "conditions": "68°F/20°C, All dry events, Standing start, Local enforced cautions, Qual scrutiny - Strict",
-          "durationMins": 30
-        },
-        {
-          "week": 2,
-          "track": "Sebring International Raceway - International",
-          "trackId": "sebring-international-raceway-international",
-          "startDate": "2026-05-20T00:00:00.000Z",
-          "endDate": "2026-05-26T00:00:00.000Z",
-          "raceDateTime": "2026-05-23T15:40:00Z",
-          "conditions": "82°F/28°C, All dry events, Standing start, Local enforced cautions, Qual scrutiny - Strict",
-          "durationMins": 30
-        },
-        {
-          "week": 3,
-          "track": "Suzuka International Racing Course - Grand Prix",
-          "trackId": "suzuka-international-racing-course-grand-prix",
-          "startDate": "2026-05-27T00:00:00.000Z",
-          "endDate": "2026-06-02T00:00:00.000Z",
-          "raceDateTime": "2026-05-30T14:05:00Z",
-          "conditions": "78°F/25°C, All dry events, Standing start, Local enforced cautions, Qual scrutiny - Strict",
-          "durationMins": 30
-        },
-        {
-          "week": 4,
-          "track": "Nürburgring Grand-Prix-Strecke - Grand Prix",
-          "trackId": "n-rburgring-grand-prix-strecke-grand-prix",
-          "startDate": "2026-06-03T00:00:00.000Z",
-          "endDate": "2026-06-09T00:00:00.000Z",
-          "raceDateTime": "2026-06-06T14:50:00Z",
-          "conditions": "66°F/19°C, All dry events, Standing start, Local enforced cautions, Qual scrutiny - Strict",
-          "durationMins": 30
+          "conditions": "Rain possible, Rolling start, Local enforced cautions, Qual scrutiny - Moderate",
+          "durationMins": 20
         }
       ]
     },
@@ -9817,97 +9620,6 @@
       ]
     },
     {
-      "id": "iracing-dtm-series-2026-season",
-      "name": "iRacing DTM Series - 2026 Season",
-      "category": "Sports Car",
-      "car": "Mercedes-AMG GT3 2020, McLaren 720S GT3 EVO, Lamborghini Temerario GT3, Ferrari 296 GT3, Aston Martin Vantage GT3 EVO, Audi R8 LMS EVO II GT3, Acura NSX GT3 EVO 22, BMW M4 GT3 EVO, Chevrolet Corvette Z06 GT3.R, Porsche 911 GT3 R (992), Ford Mustang GT3",
-      "licenseRange": "Class C 4.0 --> Pro/WC 4.0",
-      "raceFrequency": "Races Thursday at 10 & 18 GMT and Friday at 00 & 3 GMT",
-      "drops": 0,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Red Bull Ring - Grand Prix",
-          "trackId": "red-bull-ring-grand-prix",
-          "startDate": "2026-04-23T00:00:00.000Z",
-          "endDate": "2026-04-29T00:00:00.000Z",
-          "raceDateTime": "2026-04-25T13:35:00Z",
-          "conditions": "69°F/21°C, Rain chance Slight, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 2,
-          "track": "Circuit Zandvoort - Grand Prix",
-          "trackId": "circuit-zandvoort-grand-prix",
-          "startDate": "2026-05-21T00:00:00.000Z",
-          "endDate": "2026-05-27T00:00:00.000Z",
-          "raceDateTime": "2026-05-23T13:55:00Z",
-          "conditions": "67°F/19°C, Rain chance 13%, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 3,
-          "track": "Circuit de Spa-Francorchamps - Grand Prix Pits",
-          "trackId": "circuit-de-spa-francorchamps-grand-prix-pits",
-          "startDate": "2026-06-18T00:00:00.000Z",
-          "endDate": "2026-06-24T00:00:00.000Z",
-          "raceDateTime": "2026-06-20T07:50:00Z",
-          "conditions": "67°F/20°C, Rain chance Slight, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 4,
-          "track": "Brands Hatch Circuit - Grand Prix",
-          "trackId": "brands-hatch-circuit-grand-prix",
-          "startDate": "2026-07-02T00:00:00.000Z",
-          "endDate": "2026-07-08T00:00:00.000Z",
-          "raceDateTime": "2026-07-04T13:55:00Z",
-          "conditions": "67°F/20°C, Rain chance 34%, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 5,
-          "track": "Motorsport Arena Oschersleben - Grand Prix",
-          "trackId": "motorsport-arena-oschersleben-grand-prix",
-          "startDate": "2026-07-23T00:00:00.000Z",
-          "endDate": "2026-07-29T00:00:00.000Z",
-          "raceDateTime": "2026-07-25T07:50:00Z",
-          "conditions": "68°F/20°C, Rain chance Slight, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 6,
-          "track": "Nürburgring Grand-Prix-Strecke - Sprintstrecke",
-          "trackId": "n-rburgring-grand-prix-strecke-sprintstrecke",
-          "startDate": "2026-08-13T00:00:00.000Z",
-          "endDate": "2026-08-19T00:00:00.000Z",
-          "raceDateTime": "2026-08-15T14:15:00Z",
-          "conditions": "72°F/22°C, Rain chance Slight, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 7,
-          "track": "Sachsenring",
-          "trackId": "sachsenring",
-          "startDate": "2026-09-10T00:00:00.000Z",
-          "endDate": "2026-09-16T00:00:00.000Z",
-          "raceDateTime": "2026-09-12T12:00:00Z",
-          "conditions": "73°F/23°C, Rain chance Slight, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        },
-        {
-          "week": 8,
-          "track": "Hockenheimring Baden-Württemberg - Grand Prix",
-          "trackId": "hockenheimring-baden-w-rttemberg-grand-prix",
-          "startDate": "2026-10-08T00:00:00.000Z",
-          "endDate": "2026-10-14T00:00:00.000Z",
-          "raceDateTime": "2026-10-10T13:25:00Z",
-          "conditions": "66°F/19°C, Rain chance 13%, Rolling start, Local enforced cautions, Qual scrutiny - Strict. MGT3E: fuel: 65% 720GT3: fuel: 65% F296: fuel: 65% AMGT3: fuel: 65% AEVO2: fuel: 65% NSXE22: fuel: 65% M4GT3: fuel: 65% CZ06: fuel: 65% 992R: fuel: 65% FMGT3: fuel: 65%",
-          "durationMins": 55
-        }
-      ]
-    },
-    {
       "id": "lmp2-challenge-2027-season-1-fixed",
       "name": "LMP2 Challenge - 2027 Season 1 - Fixed",
       "category": "Sports Car",
@@ -11734,257 +11446,6 @@
       ]
     },
     {
-      "id": "formula-a-grand-prix-tour-fixed-2026-season",
-      "name": "Formula A - Grand Prix Tour - Fixed - 2026 Season",
-      "category": "Formula Car",
-      "car": "Mercedes-AMG W13 E Performance",
-      "licenseRange": "Class D 4.0 --> Pro/WC 4.0",
-      "raceFrequency": "Races Thur & Sat at 10, 19 GMT & Fri & Sun at 1,4 GMT",
-      "drops": 4,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Phillip Island Circuit",
-          "trackId": "phillip-island-circuit",
-          "startDate": "2026-03-05T00:00:00.000Z",
-          "endDate": "2026-03-11T00:00:00.000Z",
-          "raceDateTime": "2026-03-08T12:00:00Z",
-          "conditions": "85°F/30°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 69
-        },
-        {
-          "week": 2,
-          "track": "Autodromo Internazionale del Mugello - Grand Prix",
-          "trackId": "autodromo-internazionale-del-mugello-grand-prix",
-          "startDate": "2026-03-12T00:00:00.000Z",
-          "endDate": "2026-03-18T00:00:00.000Z",
-          "raceDateTime": "2026-03-15T12:00:00Z",
-          "conditions": "66°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 59
-        },
-        {
-          "week": 3,
-          "track": "Suzuka International Racing Course - Grand Prix",
-          "trackId": "suzuka-international-racing-course-grand-prix",
-          "startDate": "2026-03-26T00:00:00.000Z",
-          "endDate": "2026-04-01T00:00:00.000Z",
-          "raceDateTime": "2026-03-29T12:00:00Z",
-          "conditions": "67°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 53
-        },
-        {
-          "week": 4,
-          "track": "Nürburgring Grand-Prix-Strecke - Grand Prix",
-          "trackId": "n-rburgring-grand-prix-strecke-grand-prix",
-          "startDate": "2026-04-09T00:00:00.000Z",
-          "endDate": "2026-04-15T00:00:00.000Z",
-          "raceDateTime": "2026-04-12T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 60
-        },
-        {
-          "week": 5,
-          "track": "Autodromo Internazionale Enzo e Dino Ferrari - Grand Prix",
-          "trackId": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-          "startDate": "2026-04-16T00:00:00.000Z",
-          "endDate": "2026-04-22T00:00:00.000Z",
-          "raceDateTime": "2026-04-19T12:00:00Z",
-          "conditions": "66°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 63
-        },
-        {
-          "week": 6,
-          "track": "Miami International Autodrome - Grand Prix",
-          "trackId": "miami-international-autodrome-grand-prix",
-          "startDate": "2026-04-30T00:00:00.000Z",
-          "endDate": "2026-05-06T00:00:00.000Z",
-          "raceDateTime": "2026-05-03T12:00:00Z",
-          "conditions": "83°F/29°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 57
-        },
-        {
-          "week": 7,
-          "track": "Circuit Gilles Villeneuve",
-          "trackId": "circuit-gilles-villeneuve",
-          "startDate": "2026-05-21T00:00:00.000Z",
-          "endDate": "2026-05-27T00:00:00.000Z",
-          "raceDateTime": "2026-05-24T12:00:00Z",
-          "conditions": "75°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 8,
-          "track": "Long Beach Street Circuit",
-          "trackId": "long-beach-street-circuit",
-          "startDate": "2026-06-04T00:00:00.000Z",
-          "endDate": "2026-06-10T00:00:00.000Z",
-          "raceDateTime": "2026-06-07T14:40:00Z",
-          "conditions": "69°F/21°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 83
-        },
-        {
-          "week": 9,
-          "track": "Circuit de Barcelona Catalunya - Historic",
-          "trackId": "circuit-de-barcelona-catalunya-historic",
-          "startDate": "2026-06-11T00:00:00.000Z",
-          "endDate": "2026-06-17T00:00:00.000Z",
-          "raceDateTime": "2026-06-14T15:15:00Z",
-          "conditions": "78°F/26°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 65
-        },
-        {
-          "week": 10,
-          "track": "Red Bull Ring - Grand Prix",
-          "trackId": "red-bull-ring-grand-prix",
-          "startDate": "2026-06-25T00:00:00.000Z",
-          "endDate": "2026-07-01T00:00:00.000Z",
-          "raceDateTime": "2026-06-28T13:55:00Z",
-          "conditions": "79°F/26°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 11,
-          "track": "Silverstone Circuit - Grand Prix",
-          "trackId": "silverstone-circuit-grand-prix",
-          "startDate": "2026-07-02T00:00:00.000Z",
-          "endDate": "2026-07-08T00:00:00.000Z",
-          "raceDateTime": "2026-07-05T13:20:00Z",
-          "conditions": "69°F/21°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 52
-        },
-        {
-          "week": 12,
-          "track": "Circuit de Spa-Francorchamps - Grand Prix Pits",
-          "trackId": "circuit-de-spa-francorchamps-grand-prix-pits",
-          "startDate": "2026-07-16T00:00:00.000Z",
-          "endDate": "2026-07-22T00:00:00.000Z",
-          "raceDateTime": "2026-07-19T14:30:00Z",
-          "conditions": "67°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 44
-        },
-        {
-          "week": 13,
-          "track": "Hungaroring",
-          "trackId": "hungaroring",
-          "startDate": "2026-07-23T00:00:00.000Z",
-          "endDate": "2026-07-29T00:00:00.000Z",
-          "raceDateTime": "2026-07-26T14:15:00Z",
-          "conditions": "75°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 14,
-          "track": "Circuit Zandvoort - Grand Prix",
-          "trackId": "circuit-zandvoort-grand-prix",
-          "startDate": "2026-08-20T00:00:00.000Z",
-          "endDate": "2026-08-26T00:00:00.000Z",
-          "raceDateTime": "2026-08-23T14:40:00Z",
-          "conditions": "73°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 72
-        },
-        {
-          "week": 15,
-          "track": "Autodromo Nazionale Monza - Grand Prix",
-          "trackId": "autodromo-nazionale-monza-grand-prix",
-          "startDate": "2026-09-03T00:00:00.000Z",
-          "endDate": "2026-09-09T00:00:00.000Z",
-          "raceDateTime": "2026-09-06T15:15:00Z",
-          "conditions": "83°F/28°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 53
-        },
-        {
-          "week": 16,
-          "track": "MotorLand Aragón - Grand Prix",
-          "trackId": "motorland-arag-n-grand-prix",
-          "startDate": "2026-09-10T00:00:00.000Z",
-          "endDate": "2026-09-16T00:00:00.000Z",
-          "raceDateTime": "2026-09-13T12:00:00Z",
-          "conditions": "76°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 58
-        },
-        {
-          "week": 17,
-          "track": "Algarve International Circuit - Grand Prix",
-          "trackId": "algarve-international-circuit-grand-prix",
-          "startDate": "2026-09-24T00:00:00.000Z",
-          "endDate": "2026-09-30T00:00:00.000Z",
-          "raceDateTime": "2026-09-27T12:00:00Z",
-          "conditions": "73°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        },
-        {
-          "week": 18,
-          "track": "Fuji International Speedway - Grand Prix",
-          "trackId": "fuji-international-speedway-grand-prix",
-          "startDate": "2026-10-08T00:00:00.000Z",
-          "endDate": "2026-10-14T00:00:00.000Z",
-          "raceDateTime": "2026-10-11T12:00:00Z",
-          "conditions": "68°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        },
-        {
-          "week": 19,
-          "track": "Circuit of the Americas - Grand Prix",
-          "trackId": "circuit-of-the-americas-grand-prix",
-          "startDate": "2026-10-22T00:00:00.000Z",
-          "endDate": "2026-10-28T00:00:00.000Z",
-          "raceDateTime": "2026-10-25T12:00:00Z",
-          "conditions": "77°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 56
-        },
-        {
-          "week": 20,
-          "track": "Autódromo Hermanos Rodríguez - Grand Prix",
-          "trackId": "aut-dromo-hermanos-rodr-guez-grand-prix",
-          "startDate": "2026-10-29T00:00:00.000Z",
-          "endDate": "2026-11-04T00:00:00.000Z",
-          "raceDateTime": "2026-11-01T12:00:00Z",
-          "conditions": "74°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 21,
-          "track": "Autódromo José Carlos Pace - Grand Prix",
-          "trackId": "aut-dromo-jos-carlos-pace-grand-prix",
-          "startDate": "2026-11-05T00:00:00.000Z",
-          "endDate": "2026-11-11T00:00:00.000Z",
-          "raceDateTime": "2026-11-08T12:00:00Z",
-          "conditions": "69°F/21°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 22,
-          "track": "Road America - Full Course",
-          "trackId": "road-america-full-course",
-          "startDate": "2026-11-19T00:00:00.000Z",
-          "endDate": "2026-11-25T00:00:00.000Z",
-          "raceDateTime": "2026-10-31T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 47
-        },
-        {
-          "week": 23,
-          "track": "Circuit de Nevers Magny-Cours - Grand Prix",
-          "trackId": "circuit-de-nevers-magny-cours-grand-prix",
-          "startDate": "2026-11-26T00:00:00.000Z",
-          "endDate": "2026-12-02T00:00:00.000Z",
-          "raceDateTime": "2026-11-29T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 24,
-          "track": "Hockenheimring Baden-Württemberg - Grand Prix",
-          "trackId": "hockenheimring-baden-w-rttemberg-grand-prix",
-          "startDate": "2026-12-03T00:00:00.000Z",
-          "endDate": "2026-12-09T00:00:00.000Z",
-          "raceDateTime": "2026-10-31T12:00:00Z",
-          "conditions": "66°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        }
-      ]
-    },
-    {
       "id": "formula-c-dallara-f3-series-by-thrustmaster",
       "name": "Formula C - Dallara F3 Series - by Thrustmaster",
       "category": "Formula Car",
@@ -12640,257 +12101,6 @@
       ]
     },
     {
-      "id": "iracing-formula-a-grand-prix-tour-2026-season",
-      "name": "iRacing Formula A - Grand Prix Tour - 2026 Season",
-      "category": "Formula Car",
-      "car": "Mercedes-AMG W13 E Performance",
-      "licenseRange": "Class D 4.0 --> Pro/WC 4.0",
-      "raceFrequency": "Races Fri & Sun at 10, 19 GMT & Sat & Mon at 1, 4 GMT",
-      "drops": 4,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Phillip Island Circuit",
-          "trackId": "phillip-island-circuit",
-          "startDate": "2026-03-06T00:00:00.000Z",
-          "endDate": "2026-03-12T00:00:00.000Z",
-          "raceDateTime": "2026-03-08T12:00:00Z",
-          "conditions": "68°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 69
-        },
-        {
-          "week": 2,
-          "track": "Autodromo Internazionale del Mugello - Grand Prix",
-          "trackId": "autodromo-internazionale-del-mugello-grand-prix",
-          "startDate": "2026-03-13T00:00:00.000Z",
-          "endDate": "2026-03-19T00:00:00.000Z",
-          "raceDateTime": "2026-03-15T12:00:00Z",
-          "conditions": "68°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 59
-        },
-        {
-          "week": 3,
-          "track": "Suzuka International Racing Course - Grand Prix",
-          "trackId": "suzuka-international-racing-course-grand-prix",
-          "startDate": "2026-03-27T00:00:00.000Z",
-          "endDate": "2026-04-02T00:00:00.000Z",
-          "raceDateTime": "2026-03-29T12:00:00Z",
-          "conditions": "67°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 53
-        },
-        {
-          "week": 4,
-          "track": "Nürburgring Grand-Prix-Strecke - Grand Prix",
-          "trackId": "n-rburgring-grand-prix-strecke-grand-prix",
-          "startDate": "2026-04-10T00:00:00.000Z",
-          "endDate": "2026-04-16T00:00:00.000Z",
-          "raceDateTime": "2026-04-12T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 60
-        },
-        {
-          "week": 5,
-          "track": "Autodromo Internazionale Enzo e Dino Ferrari - Grand Prix",
-          "trackId": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-          "startDate": "2026-04-17T00:00:00.000Z",
-          "endDate": "2026-04-23T00:00:00.000Z",
-          "raceDateTime": "2026-04-19T12:00:00Z",
-          "conditions": "70°F/21°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 63
-        },
-        {
-          "week": 6,
-          "track": "Miami International Autodrome - Grand Prix",
-          "trackId": "miami-international-autodrome-grand-prix",
-          "startDate": "2026-05-01T00:00:00.000Z",
-          "endDate": "2026-05-07T00:00:00.000Z",
-          "raceDateTime": "2026-05-03T12:00:00Z",
-          "conditions": "82°F/28°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 57
-        },
-        {
-          "week": 7,
-          "track": "Circuit Gilles Villeneuve",
-          "trackId": "circuit-gilles-villeneuve",
-          "startDate": "2026-05-22T00:00:00.000Z",
-          "endDate": "2026-05-28T00:00:00.000Z",
-          "raceDateTime": "2026-05-24T12:00:00Z",
-          "conditions": "67°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 8,
-          "track": "Long Beach Street Circuit",
-          "trackId": "long-beach-street-circuit",
-          "startDate": "2026-06-05T00:00:00.000Z",
-          "endDate": "2026-06-11T00:00:00.000Z",
-          "raceDateTime": "2026-06-07T15:10:00Z",
-          "conditions": "74°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 83
-        },
-        {
-          "week": 9,
-          "track": "Circuit de Barcelona Catalunya - Historic",
-          "trackId": "circuit-de-barcelona-catalunya-historic",
-          "startDate": "2026-06-12T00:00:00.000Z",
-          "endDate": "2026-06-18T00:00:00.000Z",
-          "raceDateTime": "2026-06-14T16:00:00Z",
-          "conditions": "78°F/26°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 65
-        },
-        {
-          "week": 10,
-          "track": "Red Bull Ring - Grand Prix",
-          "trackId": "red-bull-ring-grand-prix",
-          "startDate": "2026-06-26T00:00:00.000Z",
-          "endDate": "2026-07-02T00:00:00.000Z",
-          "raceDateTime": "2026-06-28T14:45:00Z",
-          "conditions": "77°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 11,
-          "track": "Silverstone Circuit - Grand Prix",
-          "trackId": "silverstone-circuit-grand-prix",
-          "startDate": "2026-07-03T00:00:00.000Z",
-          "endDate": "2026-07-09T00:00:00.000Z",
-          "raceDateTime": "2026-07-05T13:35:00Z",
-          "conditions": "72°F/22°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 52
-        },
-        {
-          "week": 12,
-          "track": "Circuit de Spa-Francorchamps - Grand Prix Pits",
-          "trackId": "circuit-de-spa-francorchamps-grand-prix-pits",
-          "startDate": "2026-07-17T00:00:00.000Z",
-          "endDate": "2026-07-23T00:00:00.000Z",
-          "raceDateTime": "2026-07-19T14:10:00Z",
-          "conditions": "70°F/21°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 44
-        },
-        {
-          "week": 13,
-          "track": "Hungaroring",
-          "trackId": "hungaroring",
-          "startDate": "2026-07-24T00:00:00.000Z",
-          "endDate": "2026-07-30T00:00:00.000Z",
-          "raceDateTime": "2026-07-26T13:25:00Z",
-          "conditions": "73°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 14,
-          "track": "Circuit Zandvoort - Grand Prix",
-          "trackId": "circuit-zandvoort-grand-prix",
-          "startDate": "2026-08-21T00:00:00.000Z",
-          "endDate": "2026-08-27T00:00:00.000Z",
-          "raceDateTime": "2026-08-23T13:55:00Z",
-          "conditions": "67°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 72
-        },
-        {
-          "week": 15,
-          "track": "Autodromo Nazionale Monza - Grand Prix",
-          "trackId": "autodromo-nazionale-monza-grand-prix",
-          "startDate": "2026-09-04T00:00:00.000Z",
-          "endDate": "2026-09-10T00:00:00.000Z",
-          "raceDateTime": "2026-09-06T13:45:00Z",
-          "conditions": "77°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 53
-        },
-        {
-          "week": 16,
-          "track": "MotorLand Aragón - Grand Prix",
-          "trackId": "motorland-arag-n-grand-prix",
-          "startDate": "2026-09-11T00:00:00.000Z",
-          "endDate": "2026-09-17T00:00:00.000Z",
-          "raceDateTime": "2026-09-13T12:00:00Z",
-          "conditions": "83°F/28°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 58
-        },
-        {
-          "week": 17,
-          "track": "Algarve International Circuit - Grand Prix",
-          "trackId": "algarve-international-circuit-grand-prix",
-          "startDate": "2026-09-25T00:00:00.000Z",
-          "endDate": "2026-10-01T00:00:00.000Z",
-          "raceDateTime": "2026-09-27T12:00:00Z",
-          "conditions": "74°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        },
-        {
-          "week": 18,
-          "track": "Fuji International Speedway - Grand Prix",
-          "trackId": "fuji-international-speedway-grand-prix",
-          "startDate": "2026-10-09T00:00:00.000Z",
-          "endDate": "2026-10-15T00:00:00.000Z",
-          "raceDateTime": "2026-10-11T12:00:00Z",
-          "conditions": "73°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        },
-        {
-          "week": 19,
-          "track": "Circuit of the Americas - Grand Prix",
-          "trackId": "circuit-of-the-americas-grand-prix",
-          "startDate": "2026-10-23T00:00:00.000Z",
-          "endDate": "2026-10-29T00:00:00.000Z",
-          "raceDateTime": "2026-10-25T12:00:00Z",
-          "conditions": "72°F/22°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 56
-        },
-        {
-          "week": 20,
-          "track": "Autódromo Hermanos Rodríguez - Grand Prix",
-          "trackId": "aut-dromo-hermanos-rodr-guez-grand-prix",
-          "startDate": "2026-10-30T00:00:00.000Z",
-          "endDate": "2026-11-05T00:00:00.000Z",
-          "raceDateTime": "2026-11-01T12:00:00Z",
-          "conditions": "76°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 21,
-          "track": "Autódromo José Carlos Pace - Grand Prix",
-          "trackId": "aut-dromo-jos-carlos-pace-grand-prix",
-          "startDate": "2026-11-06T00:00:00.000Z",
-          "endDate": "2026-11-12T00:00:00.000Z",
-          "raceDateTime": "2026-11-08T12:00:00Z",
-          "conditions": "77°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 71
-        },
-        {
-          "week": 22,
-          "track": "Road America - Full Course",
-          "trackId": "road-america-full-course",
-          "startDate": "2026-11-20T00:00:00.000Z",
-          "endDate": "2026-11-26T00:00:00.000Z",
-          "raceDateTime": "2026-10-31T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 47
-        },
-        {
-          "week": 23,
-          "track": "Circuit de Nevers Magny-Cours - Grand Prix",
-          "trackId": "circuit-de-nevers-magny-cours-grand-prix",
-          "startDate": "2026-11-27T00:00:00.000Z",
-          "endDate": "2026-12-03T00:00:00.000Z",
-          "raceDateTime": "2026-11-29T12:00:00Z",
-          "conditions": "65°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 24,
-          "track": "Hockenheimring Baden-Württemberg - Grand Prix",
-          "trackId": "hockenheimring-baden-w-rttemberg-grand-prix",
-          "startDate": "2026-12-04T00:00:00.000Z",
-          "endDate": "2026-12-10T00:00:00.000Z",
-          "raceDateTime": "2026-10-31T12:00:00Z",
-          "conditions": "66°F/19°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 67
-        }
-      ]
-    },
-    {
       "id": "iracing-lotus-79-grand-prix-series",
       "name": "iRacing Lotus 79 Grand Prix Series",
       "category": "Formula Car",
@@ -13149,177 +12359,6 @@
           "raceDateTime": "2027-03-06T12:00:00Z",
           "conditions": "Rain possible, Standing start, Local advisory cautions, Qual scrutiny - Moderate",
           "durationLaps": 35
-        }
-      ]
-    },
-    {
-      "id": "vintage-grand-prix-tour-2026-season",
-      "name": "Vintage Grand Prix Tour - 2026 Season",
-      "category": "Formula Car",
-      "car": "Lotus 79",
-      "licenseRange": "Class D 4.0 --> Pro/WC 4.0",
-      "raceFrequency": "Races Weds 2 GMT, Sat 8 GMT, Sun 19 GMT, & Mon at 18 GMT",
-      "drops": 4,
-      "schedule": [
-        {
-          "week": 1,
-          "track": "Autódromo José Carlos Pace - Grand Prix",
-          "trackId": "aut-dromo-jos-carlos-pace-grand-prix",
-          "startDate": "2026-04-08T00:00:00.000Z",
-          "endDate": "2026-04-14T00:00:00.000Z",
-          "raceDateTime": "2026-04-12T12:30:00Z",
-          "conditions": "77°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 74
-        },
-        {
-          "week": 2,
-          "track": "Circuit Gilles Villeneuve",
-          "trackId": "circuit-gilles-villeneuve",
-          "startDate": "2026-04-22T00:00:00.000Z",
-          "endDate": "2026-04-28T00:00:00.000Z",
-          "raceDateTime": "2026-04-26T12:55:00Z",
-          "conditions": "82°F/28°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 3,
-          "track": "Circuit de Spa-Francorchamps - Classic Pits",
-          "trackId": "circuit-de-spa-francorchamps-classic-pits",
-          "startDate": "2026-05-06T00:00:00.000Z",
-          "endDate": "2026-05-12T00:00:00.000Z",
-          "raceDateTime": "2026-05-10T13:45:00Z",
-          "conditions": "75°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 45
-        },
-        {
-          "week": 4,
-          "track": "Canadian Tire Motorsports Park",
-          "trackId": "canadian-tire-motorsports-park",
-          "startDate": "2026-05-20T00:00:00.000Z",
-          "endDate": "2026-05-26T00:00:00.000Z",
-          "raceDateTime": "2026-05-24T14:55:00Z",
-          "conditions": "67°F/20°C, Rain chance 33%, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 81
-        },
-        {
-          "week": 5,
-          "track": "Circuit Zolder - Alternate",
-          "trackId": "circuit-zolder-alternate",
-          "startDate": "2026-06-03T00:00:00.000Z",
-          "endDate": "2026-06-09T00:00:00.000Z",
-          "raceDateTime": "2026-06-07T14:55:00Z",
-          "conditions": "72°F/22°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 70
-        },
-        {
-          "week": 6,
-          "track": "[Legacy] Silverstone Circuit - 2008 - Historical Grand Prix",
-          "trackId": "legacy-silverstone-circuit-2008-historical-grand-prix",
-          "startDate": "2026-06-24T00:00:00.000Z",
-          "endDate": "2026-06-30T00:00:00.000Z",
-          "raceDateTime": "2026-06-28T14:20:00Z",
-          "conditions": "75°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 64
-        },
-        {
-          "week": 7,
-          "track": "Nürburgring Nordschleife - Industriefahrten",
-          "trackId": "n-rburgring-nordschleife-industriefahrten",
-          "startDate": "2026-07-08T00:00:00.000Z",
-          "endDate": "2026-07-14T00:00:00.000Z",
-          "raceDateTime": "2026-07-12T14:50:00Z",
-          "conditions": "70°F/21°C, All dry events, Detached qual, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 14
-        },
-        {
-          "week": 8,
-          "track": "Red Bull Ring - Grand Prix",
-          "trackId": "red-bull-ring-grand-prix",
-          "startDate": "2026-07-22T00:00:00.000Z",
-          "endDate": "2026-07-28T00:00:00.000Z",
-          "raceDateTime": "2026-07-26T14:25:00Z",
-          "conditions": "74°F/23°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 74
-        },
-        {
-          "week": 9,
-          "track": "Circuit Zandvoort - Grand Prix",
-          "trackId": "circuit-zandvoort-grand-prix",
-          "startDate": "2026-08-05T00:00:00.000Z",
-          "endDate": "2026-08-11T00:00:00.000Z",
-          "raceDateTime": "2026-08-09T14:15:00Z",
-          "conditions": "69°F/20°C, Rain chance 29%, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 75
-        },
-        {
-          "week": 10,
-          "track": "Autodromo Nazionale Monza - GP without first chicane",
-          "trackId": "autodromo-nazionale-monza-gp-without-first-chicane",
-          "startDate": "2026-08-19T00:00:00.000Z",
-          "endDate": "2026-08-25T00:00:00.000Z",
-          "raceDateTime": "2026-08-23T14:00:00Z",
-          "conditions": "78°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 52
-        },
-        {
-          "week": 11,
-          "track": "Suzuka International Racing Course - Grand Prix",
-          "trackId": "suzuka-international-racing-course-grand-prix",
-          "startDate": "2026-09-02T00:00:00.000Z",
-          "endDate": "2026-09-08T00:00:00.000Z",
-          "raceDateTime": "2026-09-06T12:55:00Z",
-          "conditions": "78°F/25°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 53
-        },
-        {
-          "week": 12,
-          "track": "Algarve International Circuit - Grand Prix",
-          "trackId": "algarve-international-circuit-grand-prix",
-          "startDate": "2026-09-23T00:00:00.000Z",
-          "endDate": "2026-09-29T00:00:00.000Z",
-          "raceDateTime": "2026-09-27T13:40:00Z",
-          "conditions": "80°F/27°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 65
-        },
-        {
-          "week": 13,
-          "track": "Autodromo Internazionale Enzo e Dino Ferrari - Grand Prix",
-          "trackId": "autodromo-internazionale-enzo-e-dino-ferrari-grand-prix",
-          "startDate": "2026-10-07T00:00:00.000Z",
-          "endDate": "2026-10-13T00:00:00.000Z",
-          "raceDateTime": "2026-10-11T13:35:00Z",
-          "conditions": "75°F/24°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 64
-        },
-        {
-          "week": 14,
-          "track": "Adelaide Street Circuit",
-          "trackId": "adelaide-street-circuit",
-          "startDate": "2026-10-21T00:00:00.000Z",
-          "endDate": "2026-10-27T00:00:00.000Z",
-          "raceDateTime": "2026-10-25T13:05:00Z",
-          "conditions": "69°F/20°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 96
-        },
-        {
-          "week": 15,
-          "track": "Autódromo Hermanos Rodríguez - Grand Prix Historic",
-          "trackId": "aut-dromo-hermanos-rodr-guez-grand-prix-historic",
-          "startDate": "2026-11-04T00:00:00.000Z",
-          "endDate": "2026-11-10T00:00:00.000Z",
-          "raceDateTime": "2026-11-08T12:55:00Z",
-          "conditions": "72°F/22°C, Rain chance 27%, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 75
-        },
-        {
-          "week": 16,
-          "track": "Watkins Glen International - Classic Boot",
-          "trackId": "watkins-glen-international-classic-boot",
-          "startDate": "2026-11-18T00:00:00.000Z",
-          "endDate": "2026-11-24T00:00:00.000Z",
-          "raceDateTime": "2026-10-31T13:25:00Z",
-          "conditions": "71°F/22°C, All dry events, Standing start, Local advisory cautions, Qual scrutiny - Strict",
-          "durationLaps": 59
         }
       ]
     },
@@ -14124,7 +13163,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14134,7 +13173,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14144,7 +13183,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14154,7 +13193,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:45:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14164,7 +13203,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T13:25:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14174,7 +13213,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14184,7 +13223,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T18:55:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14194,7 +13233,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T19:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14204,7 +13243,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14214,7 +13253,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14224,7 +13263,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T17:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14234,7 +13273,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         }
       ]
@@ -14255,7 +13294,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14265,7 +13304,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14275,7 +13314,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14285,7 +13324,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:45:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14295,7 +13334,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14305,7 +13344,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14315,7 +13354,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T18:55:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14325,7 +13364,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T19:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14335,7 +13374,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14345,7 +13384,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14355,7 +13394,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T17:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         },
         {
@@ -14365,7 +13404,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 20
         }
       ]
@@ -14386,7 +13425,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14396,7 +13435,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14406,7 +13445,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14416,7 +13455,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:40:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14426,7 +13465,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T09:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14436,7 +13475,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14446,7 +13485,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14456,7 +13495,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T19:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14466,7 +13505,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14476,7 +13515,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14486,7 +13525,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14496,7 +13535,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T17:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         }
       ]
@@ -14517,7 +13556,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14527,7 +13566,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14537,7 +13576,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14547,7 +13586,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:40:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14557,7 +13596,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T07:25:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14567,7 +13606,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T09:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14577,7 +13616,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14587,7 +13626,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T19:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14597,7 +13636,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14607,7 +13646,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14617,7 +13656,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14627,7 +13666,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T17:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         }
       ]
@@ -14648,7 +13687,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14658,7 +13697,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14668,7 +13707,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14678,7 +13717,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14688,7 +13727,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14698,7 +13737,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T18:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14708,7 +13747,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14718,7 +13757,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14728,7 +13767,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T12:40:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14738,7 +13777,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14748,7 +13787,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T19:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14758,7 +13797,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         }
       ]
@@ -14779,7 +13818,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14789,7 +13828,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T16:45:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14799,7 +13838,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14809,7 +13848,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14819,7 +13858,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14829,7 +13868,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14839,7 +13878,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14849,7 +13888,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14859,7 +13898,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14869,7 +13908,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-05-01T19:45:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14879,7 +13918,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T19:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 25
         },
         {
@@ -14889,7 +13928,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         }
       ]
@@ -14910,7 +13949,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14920,7 +13959,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T16:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14930,7 +13969,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14940,7 +13979,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14950,7 +13989,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T17:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14960,7 +13999,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T16:10:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14970,7 +14009,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14980,7 +14019,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -14990,7 +14029,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -15000,7 +14039,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -15010,7 +14049,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         },
         {
@@ -15020,7 +14059,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled",
           "durationLaps": 30
         }
       ]
@@ -15041,7 +14080,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-09-19T18:20:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15051,7 +14090,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-09-26T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15061,7 +14100,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2026-10-03T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15071,7 +14110,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2026-10-10T19:05:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15081,7 +14120,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2026-10-17T13:25:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15091,7 +14130,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-05-01T18:45:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15101,7 +14140,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2026-10-31T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15111,7 +14150,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:55:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15121,7 +14160,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:35:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15131,7 +14170,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T15:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15141,7 +14180,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:50:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         },
         {
@@ -15151,7 +14190,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Cautions disabled. DLM350: 1 tire sets",
+          "conditions": "All dry events, Rolling start, Start zone, Cautions disabled. DLM350: 1 tire sets",
           "durationLaps": 30
         }
       ]
@@ -15172,7 +14211,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T17:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 2,
@@ -15181,7 +14220,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T12:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 3,
@@ -15190,7 +14229,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 4,
@@ -15199,7 +14238,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 5,
@@ -15208,7 +14247,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 6,
@@ -15217,7 +14256,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 7,
@@ -15226,7 +14265,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 8,
@@ -15235,7 +14274,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 9,
@@ -15244,7 +14283,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 10,
@@ -15253,7 +14292,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 11,
@@ -15262,7 +14301,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T12:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         },
         {
           "week": 12,
@@ -15271,7 +14310,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T19:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets H:8L C:10L F:50L"
         }
       ]
     },
@@ -15291,7 +14330,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15301,7 +14340,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15311,7 +14350,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T16:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15321,7 +14360,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15331,7 +14370,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15341,7 +14380,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15351,7 +14390,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15361,7 +14400,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15371,7 +14410,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15381,7 +14420,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15391,7 +14430,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T16:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         },
         {
@@ -15401,7 +14440,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T19:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. BBM: 1 tire sets 50 laps",
           "durationMins": 50
         }
       ]
@@ -15422,7 +14461,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-05-01T19:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 2,
@@ -15431,7 +14470,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 3,
@@ -15440,7 +14479,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 4,
@@ -15449,7 +14488,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 5,
@@ -15458,7 +14497,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T18:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 6,
@@ -15467,7 +14506,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 7,
@@ -15476,7 +14515,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 8,
@@ -15485,7 +14524,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 9,
@@ -15494,7 +14533,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 10,
@@ -15503,7 +14542,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 11,
@@ -15512,7 +14551,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         },
         {
           "week": 12,
@@ -15521,7 +14560,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T16:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:25L"
         }
       ]
     },
@@ -15541,7 +14580,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-05-01T19:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15551,7 +14590,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15561,7 +14600,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15571,7 +14610,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15581,7 +14620,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T18:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15591,7 +14630,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15601,7 +14640,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15611,7 +14650,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15621,7 +14660,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T09:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15631,7 +14670,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15641,7 +14680,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15651,7 +14690,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T16:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         }
       ]
@@ -15672,7 +14711,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 2,
@@ -15681,7 +14720,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T12:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 3,
@@ -15690,7 +14729,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T16:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 4,
@@ -15699,7 +14738,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 5,
@@ -15708,7 +14747,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 6,
@@ -15717,7 +14756,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 7,
@@ -15726,7 +14765,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 8,
@@ -15735,7 +14774,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 9,
@@ -15744,7 +14783,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 10,
@@ -15753,7 +14792,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-03-01T17:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 11,
@@ -15762,7 +14801,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 12,
@@ -15771,7 +14810,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         }
       ]
     },
@@ -15791,7 +14830,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15801,7 +14840,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15811,7 +14850,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T15:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15821,7 +14860,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15831,7 +14870,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-03-01T19:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15841,7 +14880,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15851,7 +14890,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15861,7 +14900,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15871,7 +14910,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15881,7 +14920,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15891,7 +14930,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -15901,7 +14940,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         }
       ]
@@ -15922,7 +14961,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 2,
@@ -15931,7 +14970,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 3,
@@ -15940,7 +14979,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T15:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 4,
@@ -15949,7 +14988,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 5,
@@ -15958,7 +14997,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 6,
@@ -15967,7 +15006,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-05-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 7,
@@ -15976,7 +15015,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T16:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 8,
@@ -15985,7 +15024,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T18:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 9,
@@ -15994,7 +15033,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 10,
@@ -16003,7 +15042,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 11,
@@ -16012,7 +15051,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T17:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         },
         {
           "week": 12,
@@ -16021,7 +15060,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T18:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. SSD: 1 tire sets H:8L C:10L F:25L"
         }
       ]
     },
@@ -16041,7 +15080,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 2,
@@ -16050,7 +15089,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 3,
@@ -16059,7 +15098,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 4,
@@ -16068,7 +15107,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 5,
@@ -16077,7 +15116,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 6,
@@ -16086,7 +15125,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T18:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 7,
@@ -16095,7 +15134,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 8,
@@ -16104,7 +15143,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 9,
@@ -16113,7 +15152,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 10,
@@ -16122,7 +15161,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 11,
@@ -16131,7 +15170,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 12,
@@ -16140,7 +15179,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         }
       ]
     },
@@ -16160,7 +15199,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T21:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16170,7 +15209,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16180,7 +15219,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16190,7 +15229,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16200,7 +15239,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-01-16T16:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16210,7 +15249,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T18:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16220,7 +15259,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16230,7 +15269,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16240,7 +15279,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16250,7 +15289,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T16:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16260,7 +15299,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16270,7 +15309,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         }
       ]
@@ -16291,7 +15330,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T16:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16301,7 +15340,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16311,7 +15350,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T16:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16321,7 +15360,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16331,7 +15370,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16341,7 +15380,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16351,7 +15390,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16361,7 +15400,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16371,7 +15410,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16381,7 +15420,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16391,7 +15430,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T16:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         },
         {
@@ -16401,7 +15440,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 30 laps",
           "durationMins": 25
         }
       ]
@@ -16422,7 +15461,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 2,
@@ -16431,7 +15470,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 3,
@@ -16440,7 +15479,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 4,
@@ -16449,7 +15488,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 5,
@@ -16458,7 +15497,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 6,
@@ -16467,7 +15506,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 7,
@@ -16476,7 +15515,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T17:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 8,
@@ -16485,7 +15524,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T18:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 9,
@@ -16494,7 +15533,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 10,
@@ -16503,7 +15542,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 11,
@@ -16512,7 +15551,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T19:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         },
         {
           "week": 12,
@@ -16521,7 +15560,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:6L F:30L"
         }
       ]
     },
@@ -16541,7 +15580,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 2,
@@ -16550,7 +15589,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 3,
@@ -16559,7 +15598,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 4,
@@ -16568,7 +15607,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T19:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 5,
@@ -16577,7 +15616,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-05-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 6,
@@ -16586,7 +15625,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-01-23T12:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 7,
@@ -16595,7 +15634,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T15:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 8,
@@ -16604,7 +15643,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 9,
@@ -16613,7 +15652,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 10,
@@ -16622,7 +15661,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 11,
@@ -16631,7 +15670,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 12,
@@ -16640,7 +15679,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         }
       ]
     },
@@ -16660,7 +15699,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 2,
@@ -16669,7 +15708,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 3,
@@ -16678,7 +15717,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T16:50:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 4,
@@ -16687,7 +15726,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 5,
@@ -16696,7 +15735,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 6,
@@ -16705,7 +15744,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 7,
@@ -16714,7 +15753,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 8,
@@ -16723,7 +15762,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 9,
@@ -16732,7 +15771,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 10,
@@ -16741,7 +15780,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 11,
@@ -16750,7 +15789,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T16:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         },
         {
           "week": 12,
@@ -16759,7 +15798,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:30L"
         }
       ]
     },
@@ -16779,7 +15818,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 2,
@@ -16788,7 +15827,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 3,
@@ -16797,7 +15836,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-01-02T12:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 4,
@@ -16806,7 +15845,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 5,
@@ -16815,7 +15854,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 6,
@@ -16824,7 +15863,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-05-01T14:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 7,
@@ -16833,7 +15872,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-01-30T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 8,
@@ -16842,7 +15881,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T16:45:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 9,
@@ -16851,7 +15890,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-03-01T16:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 10,
@@ -16860,7 +15899,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 11,
@@ -16869,7 +15908,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T19:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         },
         {
           "week": 12,
@@ -16878,7 +15917,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-03-06T13:15:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. H:8L C:10L F:50L"
         }
       ]
     },
@@ -16898,7 +15937,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-09-19T20:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16908,7 +15947,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-09-26T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16918,7 +15957,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2026-10-03T17:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16928,7 +15967,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2026-10-10T13:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16938,7 +15977,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2026-10-17T17:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16948,7 +15987,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-05-01T14:20:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16958,7 +15997,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2026-10-31T18:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16968,7 +16007,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2026-11-07T12:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16978,7 +16017,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16988,7 +16027,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -16998,7 +16037,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         },
         {
@@ -17008,7 +16047,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Double-file Back. 40 laps",
           "durationMins": 30
         }
       ]
@@ -17029,7 +16068,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 2,
@@ -17038,7 +16077,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 3,
@@ -17047,7 +16086,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 4,
@@ -17056,7 +16095,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T17:25:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 5,
@@ -17065,7 +16104,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 6,
@@ -17074,7 +16113,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 7,
@@ -17083,7 +16122,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 8,
@@ -17092,7 +16131,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 9,
@@ -17101,7 +16140,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T18:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 10,
@@ -17110,7 +16149,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 11,
@@ -17119,7 +16158,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T13:40:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L"
         },
         {
           "week": 12,
@@ -17128,7 +16167,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T18:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L DIRT ROAD"
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. H:8L C:10L F:30L DIRT ROAD"
         }
       ]
     },
@@ -17148,7 +16187,7 @@
           "startDate": "2026-12-15T00:00:00.000Z",
           "endDate": "2026-12-21T00:00:00.000Z",
           "raceDateTime": "2026-12-19T12:35:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17158,7 +16197,7 @@
           "startDate": "2026-12-22T00:00:00.000Z",
           "endDate": "2026-12-28T00:00:00.000Z",
           "raceDateTime": "2026-12-26T15:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17168,7 +16207,7 @@
           "startDate": "2026-12-29T00:00:00.000Z",
           "endDate": "2027-01-04T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17178,7 +16217,7 @@
           "startDate": "2027-01-05T00:00:00.000Z",
           "endDate": "2027-01-11T00:00:00.000Z",
           "raceDateTime": "2027-01-09T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17188,7 +16227,7 @@
           "startDate": "2027-01-12T00:00:00.000Z",
           "endDate": "2027-01-18T00:00:00.000Z",
           "raceDateTime": "2027-04-01T14:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17198,7 +16237,7 @@
           "startDate": "2027-01-19T00:00:00.000Z",
           "endDate": "2027-01-25T00:00:00.000Z",
           "raceDateTime": "2027-03-01T18:55:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17208,7 +16247,7 @@
           "startDate": "2027-01-26T00:00:00.000Z",
           "endDate": "2027-02-01T00:00:00.000Z",
           "raceDateTime": "2027-03-01T13:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17218,7 +16257,7 @@
           "startDate": "2027-02-02T00:00:00.000Z",
           "endDate": "2027-02-08T00:00:00.000Z",
           "raceDateTime": "2027-02-06T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17228,7 +16267,7 @@
           "startDate": "2027-02-09T00:00:00.000Z",
           "endDate": "2027-02-15T00:00:00.000Z",
           "raceDateTime": "2027-02-13T18:10:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17238,7 +16277,7 @@
           "startDate": "2027-02-16T00:00:00.000Z",
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T17:05:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17248,7 +16287,7 @@
           "startDate": "2027-02-23T00:00:00.000Z",
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-04-01T20:30:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         },
         {
@@ -17258,7 +16297,7 @@
           "startDate": "2027-03-02T00:00:00.000Z",
           "endDate": "2027-03-08T00:00:00.000Z",
           "raceDateTime": "2027-04-01T12:00:00Z",
-          "conditions": "All dry events, Rolling start, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
+          "conditions": "All dry events, Rolling start, Start zone, Full course cautions, Cautions laps do not count, Single-file Maintain. 30 laps",
           "durationMins": 25
         }
       ]
