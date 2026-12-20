@@ -3,7 +3,7 @@
     "season": "2027 Season 1",
     "seasonNumber": 1,
     "seasonYear": 2027,
-    "lastUpdated": "2026-12-18T12:01:58.055Z",
+    "lastUpdated": "2026-12-20T11:41:30.454Z",
     "weeks": 14
   },
   "series": [
@@ -3393,7 +3393,7 @@
           "endDate": "2027-02-22T00:00:00.000Z",
           "raceDateTime": "2027-02-20T12:40:00Z",
           "conditions": "All dry events, Rolling start, Full course cautions, Lucky dog, Double-file Inside, Qual scrutiny - Moderate. C87: 3 tire sets F87: 3 tire sets P87: 3 tire sets B87: 3 tire sets",
-          "durationLaps": 50
+          "durationLaps": 90
         },
         {
           "week": 11,
@@ -3403,7 +3403,7 @@
           "endDate": "2027-03-01T00:00:00.000Z",
           "raceDateTime": "2027-02-27T12:00:00Z",
           "conditions": "All dry events, Rolling start, Full course cautions, Lucky dog, Double-file Inside, Qual scrutiny - Moderate. C87: 3 tire sets F87: 3 tire sets P87: 3 tire sets B87: 3 tire sets",
-          "durationLaps": 90
+          "durationLaps": 50
         },
         {
           "week": 12,
