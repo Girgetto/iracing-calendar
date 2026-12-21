@@ -27,7 +27,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-xs text-slate-500 light-theme:text-gray-500 mb-10">
-            Last updated: February 2026
+            Last updated: December 2026
           </p>
 
           <div className="space-y-8 text-sm text-slate-300 light-theme:text-gray-700 leading-relaxed">
@@ -39,7 +39,8 @@ export default function PrivacyPage() {
                 iRacing Calendar is a free, open-source tool for browsing the
                 iRacing season schedule. This site does not collect, process, or
                 store any personal data. No user accounts, no sign-up, no
-                tracking.
+                cookies. We only count anonymous page views to see how the site
+                is used (see Anonymous analytics below).
               </p>
             </section>
 
@@ -49,10 +50,24 @@ export default function PrivacyPage() {
               </h2>
               <ul className="list-disc list-inside space-y-1">
                 <li>No personal information (name, email, IP address)</li>
-                <li>No analytics or tracking cookies</li>
-                <li>No advertising or third-party tracking scripts</li>
+                <li>No cookies of any kind</li>
+                <li>No advertising or cross-site tracking scripts</li>
                 <li>No user accounts or authentication</li>
               </ul>
+            </section>
+
+            <section>
+              <h2 className="text-lg font-semibold text-white light-theme:text-gray-900 mb-3">
+                Anonymous analytics
+              </h2>
+              <p>
+                We use Vercel Web Analytics, provided by our hosting provider, to
+                count page views in aggregate: which pages are visited, the
+                referring site, and the visitor&apos;s country, browser, operating
+                system and device type. It uses no cookies and does not identify
+                or follow individual visitors across sites. We only see aggregated
+                totals.
+              </p>
             </section>
 
             <section>

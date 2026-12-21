@@ -12,6 +12,7 @@
     "sync-data": "node --env-file=.env sync-season-data.js"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "16.1.6",
     "pdf-parse": "^2.4.5",
     "react": "19.2.3",
