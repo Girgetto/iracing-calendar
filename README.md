@@ -115,22 +115,6 @@ workflow's sync step at `sync-season-data.js`:
 | `IRACING_EMAIL` | iRacing account email |
 | `IRACING_PASSWORD` | iRacing account password |
 
-### Watching for OAuth registration to reopen
-
-Because iRacing announces the reopening only on their forums and in release
-notes, `.github/workflows/watch-iracing-oauth.yml` polls the two doc pages that
-carry the pause notice every Monday and **opens an issue when the notice
-disappears**. Run it by hand any time:
-
-```bash
-npm run check-oauth
-```
-
-Exit codes: `0` still paused, `3` notice gone (may be open), `1` indeterminate
-(page moved or unreachable). The check is text-based, so confirm on
-[oauth.iracing.com/accountmanagement](https://oauth.iracing.com/accountmanagement)
-before acting — iRacing may simply have reworded the page.
-
 ## Updating from a PDF by hand
 
 Normally you don't need this — `npm run sync-pdf` fetches the current PDF for
