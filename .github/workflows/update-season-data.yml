@@ -14,8 +14,7 @@ name: Update iRacing season data
 # NOTE: this deliberately does NOT use the iRacing Data API. That API requires
 # an OAuth client and iRacing has paused issuing new client IDs, which left
 # this workflow silently skipping every run (and the calendar ~2 months stale).
-# sync-season-data.js is kept for the day registration reopens — see
-# watch-iracing-oauth.yml, which watches for exactly that.
+# sync-season-data.js is kept for the day registration reopens.
 
 on:
   schedule:
